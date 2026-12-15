@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {"source": "/admin-cloud.html", "headers": [{"key":"X-Robots-Tag","value":"noindex, nofollow"}]},
+    {"source": "/supabase-config.js", "headers": [{"key":"Cache-Control","value":"no-store"}]}
+  ]
+}
