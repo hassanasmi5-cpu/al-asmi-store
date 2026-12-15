@@ -1,24 +1,17 @@
-# AL ASMI — Website build
+# AL ASMI — Website
 
-## Pages
-- `index.html`: bilingual brand homepage and 20-concept collection.
-- `product.html?sku=ATHAR`: reusable individual fragrance detail page for all 20 concepts.
-- `story.html`: standalone story of the house.
-- `gifting.html`: standalone gifting experience concept.
-- `experience.html`: commerce-readiness page and next-stage scope.
+واجهة تعريفية ثنائية اللغة لعلامة AL ASMI، مع صفحات القصة والهدايا وتجربة العلامة وقالب تفاصيل العطر.
 
-## Four stages delivered in this build
-1. Individual fragrance detail pages (one reusable page template, selected by SKU).
-2. Standalone brand story.
-3. Standalone gifting page.
-4. E-commerce-ready structure and clear commerce-status page.
+## Supabase
 
-## Important
-This is a bilingual presentation prototype. Fragrance names, taglines and scent directions are concepts; final notes, formulas, performance, pricing, inventory and product claims require sampling and approval. No live checkout, payment collection, orders or shipping integration is enabled. Do not use this prototype to take sales until licensing, product registration/approvals and the licensed seller/fulfilment arrangement are confirmed.
+هذه الحزمة متوافقة مع جداول Supabase الحالية التي تستخدم `products.slug`, `products.price`, `products.old_price` وحقول القصة والعرض، ومع صلاحية `public.is_admin()` الحالية. راجع `CLOUD_SETUP_AR.md`.
 
-## Preview
-Open `index.html` in a browser. Keep the `assets` folder next to the HTML files.
+**لا تشغّل SQL المرفق من نسخ أقدم، ولا تنشئ الجداول من جديد.**
 
+## Deployment
 
-## Cloud backend
-See `CLOUD_SETUP_AR.md`. Run `supabase/schema.sql`, configure `supabase-config.js`, deploy with Vercel, and use `admin-cloud.html` for centralized product management.
+ارفع محتويات هذا المجلد إلى GitHub ثم اربط المستودع مع Vercel. لا يلزم شراء نطاق في مرحلة الاختبار.
+
+## Commerce status
+
+الشراء والدفع والطلبات والشحن غير مفعّلة. لا تستقبل أموالاً من هذه النسخة. يلزم إعداد قانوني وتجاري وتكامل خادمي آمن قبل إطلاق المبيعات.
